@@ -11,7 +11,7 @@ export const SkillsSection = () => {
 
   return (
     <section id="skills" className="relative py-24 sm:py-32">
-      <AmbientBackground showGrid={false} />
+      <AmbientBackground showGrain={false} />
 
       <div className="container relative flex flex-col gap-16">
         <SectionHeading
