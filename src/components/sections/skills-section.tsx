@@ -15,6 +15,7 @@ export const SkillsSection = () => {
 
       <div className="container relative flex flex-col gap-16">
         <SectionHeading
+          number="01"
           eyebrow={t("skills.eyebrow")}
           title={t("skills.title")}
           description={t("skills.description")}

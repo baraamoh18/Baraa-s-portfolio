@@ -14,47 +14,61 @@
   },
   "hero": {
     "badge": "Available for select engagements",
-    "greeting": "Baraa \u2014 Frontend Engineer",
+    "greeting": "Baraa, frontend developer",
     "titlePrefix": "I build",
-    "words": ["stunning interfaces", "scalable apps", "seamless experiences"],
-    "description": "I design and engineer premium, high-performance web products \u2014 blending clean architecture, meticulous motion design, and pixel-level craft into interfaces people love to use.",
+    "words": [
+      "Arabic-first dashboards",
+      "interfaces that read right to left",
+      "small tools people actually use"
+    ],
+    "description": "I'm Baraa, a frontend developer working mostly in React and TypeScript. I like turning messy, real-world workflows (a shop's notebook of debts, a student club's events) into screens that are calm and easy to use, in Arabic and English.",
     "ctaPrimary": "View Projects",
     "ctaSecondary": "Start a Project",
     "resume": "Download CV",
-    "stats": {
-      "experience": "Years Experience",
-      "projects": "Projects Shipped",
-      "satisfaction": "Client Satisfaction"
-    },
-    "scrollHint": "Scroll to explore"
+    "scrollHint": "See my work",
+    "photoCaption": "That's me",
+    "highlights": {
+      "react": {
+        "value": "React & TS",
+        "label": "What I build with every day"
+      },
+      "rtl": {
+        "value": "RTL",
+        "label": "Arabic layouts done properly"
+      },
+      "motion": {
+        "value": "Framer",
+        "label": "Motion when it helps"
+      }
+    }
   },
   "skills": {
-    "eyebrow": "Tech Stack",
-    "title": "Skills & Tools",
-    "description": "A curated toolkit refined across dozens of production builds \u2014 chosen for performance, developer experience, and long-term maintainability.",
+    "eyebrow": "Toolkit",
+    "title": "What I work with",
+    "description": "The tools I reach for on real projects, from styling and motion to talking to an API.",
     "categories": {
       "frontend": {
         "title": "Frontend Engineering",
-        "description": "Building resilient, type-safe interfaces with modern React architecture."
+        "description": "Typed React components that stay readable as the app grows."
       },
       "styling": {
         "title": "Styling & Motion",
-        "description": "Crafting refined visual language and fluid, purposeful animation."
+        "description": "Tailwind for layout, Framer Motion for the small moments that need it."
       },
       "tooling": {
         "title": "Tooling & Workflow",
-        "description": "Fast, reliable pipelines from local dev to production deploys."
+        "description": "Vite for speed, Git for sanity, tests where they earn their keep."
       },
       "backend": {
         "title": "API & State Management",
-        "description": "Managing complex application state and seamlessly integrating headless APIs."
+        "description": "Fetching, caching and syncing data so the screen never shows stale numbers."
       }
     }
   },
   "projects": {
-    "eyebrow": "Selected Work",
-    "title": "Projects",
-    "description": "A closer look at recent products \u2014 the problems they solved and the craft behind the solution.",
+    "eyebrow": "Work",
+    "title": "Things I've built",
+    "description": "Three projects, what each one was for, and how I went about it.",
     "yearLabel": "Year",
     "roleLabel": "Role",
     "stackLabel": "Stack",
@@ -65,51 +79,51 @@
     "items": {
       "trosc": {
         "title": "TROSC Website",
-        "description": "The official platform for TROSC — a student-led tech community at the Faculty of Computers and Information — built to guide learners through structured tracks in Frontend, Backend, Mobile, AI, and more.",
-        "challenge": "The community needed a central hub where students could discover available tracks, explore upcoming events, and connect with the team — all in one cohesive, branded experience that reflected TROSC's energy.",
-        "solution": "I designed and built a clean, multi-page website with a home section that communicates TROSC's identity immediately, a tracks directory, and an events listing — making it easy for new students to find their learning path and feel part of the family."
+        "description": "The website for TROSC, a student tech community at the Faculty of Computers and Information. It helps students find a learning track (Frontend, Backend, Mobile, AI and more) and see what's coming up.",
+        "challenge": "Students had no single place to see which tracks existed, when events were happening, or who to talk to. The community needed one site that felt like TROSC.",
+        "solution": "I built a multi-page site with a home page that says who TROSC is right away, a directory of tracks, and an events list, so a new student can find their path in a couple of clicks."
       },
       "tijara": {
         "title": "TIJARA Dashboard",
-        "description": "A full-featured Arabic-first business management dashboard for tracking sales, inventory, debts, and daily revenue — built for shop owners who need clarity over their numbers at a glance.",
-        "challenge": "Shop owners were managing their business through scattered notebooks and manual records, with no real-time overview of their financial health, outstanding debts, or which products were actually moving.",
-        "solution": "I built a right-to-left dashboard that surfaces the most critical business metrics on the home screen — daily revenue, stock alerts, and debt summaries — backed by a structured data layer via Xano and React Query to keep everything in sync without stale reads."
+        "description": "An Arabic-first dashboard for small shop owners to track sales, stock, debts and daily revenue, so they can see where their money is at a glance.",
+        "challenge": "Shop owners were running their business from notebooks and scattered records, with no quick view of what was owed, what was selling, or how the day went.",
+        "solution": "I built a right-to-left dashboard that puts daily revenue, stock alerts and debt summaries on the first screen, with Xano and React Query keeping the data in sync."
       },
       "todo-app": {
         "title": "ToDo App",
-        "description": "A minimal yet polished personal task manager built to help you organize your day, track your missions, and stay on top of what actually matters.",
-        "challenge": "As a first full-stack web project, the challenge was not just building something that works — but designing a product that feels intentional, with a smooth authentication flow and a clear, distraction-free task interface.",
-        "solution": "I crafted a clean sign-up and login flow, a task list that lets you add, complete, and remove items effortlessly, and a visual progress indicator that makes the act of getting things done feel satisfying — all without a backend, using LocalStorage for persistence."
+        "description": "A small personal task manager. Add your tasks, tick them off, and watch the progress bar fill up.",
+        "challenge": "It was my first full web project, so the goal wasn't only to make it work but to make it feel finished: a proper sign-up flow and a task list with no clutter.",
+        "solution": "I built sign-up and login screens, a task list where adding, completing and deleting all feel quick, and a progress indicator, with everything saved in LocalStorage."
       }
     }
   },
   "contact": {
-    "eyebrow": "Get in Touch",
-    "title": "Let's build something great",
-    "description": "Have a product in mind or an interface that deserves a redesign? Tell me about it \u2014 I read every message personally.",
+    "eyebrow": "Contact",
+    "title": "Say hello",
+    "description": "Got a project, a role, or just a question about something I built? Send me a message. I read every one myself.",
     "form": {
       "name": "Your name",
-      "namePlaceholder": "Jane Doe",
+      "namePlaceholder": "Your name",
       "email": "Email address",
-      "emailPlaceholder": "jane@company.com",
+      "emailPlaceholder": "you@example.com",
       "message": "Message",
-      "messagePlaceholder": "Tell me a little about your project\u2026",
+      "messagePlaceholder": "What are you working on?",
       "submit": "Send Message",
-      "submitting": "Sending\u2026",
-      "success": "Message sent \u2014 I'll be in touch shortly.",
+      "submitting": "Sending…",
+      "success": "Thanks, your message is on its way. I'll get back to you soon.",
       "error": "Something went wrong. Please try again."
     },
     "info": {
       "emailLabel": "Email",
       "locationLabel": "Location",
-      "location": "Remote \u2014 Worldwide",
+      "location": "Egypt, open to remote work",
       "availabilityLabel": "Availability",
       "availability": "Open to freelance & full-time roles"
     }
   },
   "footer": {
     "rights": "All rights reserved.",
-    "builtWith": "Designed & built by Baraa",
+    "builtWith": "Designed and built by Baraa",
     "backToTop": "Back to top"
   }
 }

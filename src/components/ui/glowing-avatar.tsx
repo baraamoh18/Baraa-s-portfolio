@@ -7,43 +7,21 @@ export interface GlowingAvatarProps {
   alt: string;
   className?: string;
   href?: string;
+  caption?: string;
 }
 
 /**
- * The hero headshot: a floating card with a soft, breathing glow behind it.
- * Supports an optional `href` to make the card a clickable link with a
- * LinkedIn-style hover overlay.
+ * The hero headshot: a slightly tilted photo, like one pinned to a board,
+ * with an optional small caption label. `href` makes it a link with a
+ * LinkedIn hover overlay.
  */
-export const GlowingAvatar = ({ src, alt, className, href }: GlowingAvatarProps) => {
+export const GlowingAvatar = ({ src, alt, className, href, caption }: GlowingAvatarProps) => {
   const [hovered, setHovered] = useState(false);
 
   return (
     <div className={cn("relative flex items-center justify-center", className)}>
-      {/* Ambient breathing glow */}
-      <motion.div
-        aria-hidden
-        className="absolute h-[80%] w-[80%] rounded-full bg-white/[0.14] blur-[80px]"
-        animate={{ opacity: [0.35, 0.6, 0.35], scale: [1, 1.1, 1] }}
-        transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-      />
-      <motion.div
-        aria-hidden
-        className="absolute h-2/3 w-2/3 rounded-full border border-white/10"
-        animate={{ scale: [1, 1.15, 1], opacity: [0.4, 0.15, 0.4] }}
-        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-      />
-
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.9, ease: "easeOut" }}
-        className="relative z-10 w-full"
-      >
-        <motion.div
-          animate={{ y: [0, -14, 0] }}
-          transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-          className="relative mx-auto aspect-[4/5] w-full max-w-sm"
-        >
+      <div className="relative z-10 w-full">
+        <div className="relative mx-auto aspect-[4/5] w-full max-w-sm -rotate-2 transition-transform duration-500 ease-out hover:rotate-0 rtl:rotate-2 rtl:hover:rotate-0">
           {/* Clickable card wrapper */}
           <a
             href={href}
@@ -55,9 +33,7 @@ export const GlowingAvatar = ({ src, alt, className, href }: GlowingAvatarProps)
             onMouseLeave={() => setHovered(false)}
           >
             <motion.div
-              animate={hovered ? { scale: 1.03, y: -6 } : { scale: 1, y: 0 }}
-              transition={{ type: "spring", stiffness: 260, damping: 22 }}
-              className="relative h-full w-full overflow-hidden rounded-[2rem] border border-white/10 shadow-2xl shadow-black/60"
+              className="relative h-full w-full overflow-hidden rounded-xl border border-white/10 shadow-2xl shadow-black/60"
             >
               <img
                 src={src}
@@ -82,7 +58,7 @@ export const GlowingAvatar = ({ src, alt, className, href }: GlowingAvatarProps)
                 <motion.div
                   animate={hovered ? { y: 0, opacity: 1 } : { y: 12, opacity: 0 }}
                   transition={{ duration: 0.3, delay: 0.05 }}
-                  className="flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-2.5 backdrop-blur-sm"
+                  className="flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-5 py-2.5 backdrop-blur-sm"
                 >
                   {/* LinkedIn icon */}
                   <svg
@@ -98,18 +74,24 @@ export const GlowingAvatar = ({ src, alt, className, href }: GlowingAvatarProps)
               </motion.div>
 
               {/* Subtle border ring */}
-              <div className="absolute inset-0 rounded-[2rem] ring-1 ring-inset ring-white/10" />
+              <div className="absolute inset-0 rounded-xl ring-1 ring-inset ring-white/10" />
 
               {/* Hover border highlight */}
               <motion.div
                 animate={hovered ? { opacity: 1 } : { opacity: 0 }}
                 transition={{ duration: 0.25 }}
-                className="absolute inset-0 rounded-[2rem] ring-1 ring-inset ring-white/30"
+                className="absolute inset-0 rounded-xl ring-1 ring-inset ring-white/30"
               />
             </motion.div>
           </a>
-        </motion.div>
-      </motion.div>
+
+          {caption && (
+            <span className="absolute -bottom-4 start-6 rotate-2 rounded-md bg-sand px-3 py-1 text-sm font-semibold text-background shadow-lg shadow-black/40 rtl:-rotate-2">
+              {caption}
+            </span>
+          )}
+        </div>
+      </div>
     </div>
   );
 };

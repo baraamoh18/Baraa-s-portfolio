@@ -39,6 +39,9 @@
   --surface-foreground: 0 0% 95%;
 
   --radius: 0.9rem;
+
+  /* One warm accent so the monochrome palette has a bit of personality */
+  --sand: 32 78% 64%;
 }
 
 * {

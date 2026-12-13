@@ -46,7 +46,7 @@ export const Footer = () => {
               target="_blank"
               rel="noreferrer"
               aria-label={key}
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-muted-foreground transition-colors hover:border-white/30 hover:text-foreground"
+              className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-muted-foreground transition-colors hover:border-white/30 hover:text-foreground"
             >
               <Icon className="h-4 w-4" />
             </a>
@@ -56,9 +56,8 @@ export const Footer = () => {
         <motion.button
           type="button"
           onClick={scrollToTop}
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.92 }}
-          className="flex items-center gap-2 rounded-full border border-white/10 px-4 py-2 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+          whileTap={{ scale: 0.96 }}
+          className="flex items-center gap-2 rounded-lg border border-white/10 px-4 py-2 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
         >
           {t("footer.backToTop")}
           <ArrowUp className="h-3.5 w-3.5" />
@@ -66,7 +65,7 @@ export const Footer = () => {
       </div>
       <div className="border-t border-white/5 py-6">
         <p className="text-center text-xs text-muted-foreground">
-          &copy; {new Date().getFullYear()} {SITE_CONFIG.name} &mdash; {t("footer.rights")}
+          &copy; {new Date().getFullYear()} {SITE_CONFIG.name} &middot; {t("footer.rights")}
         </p>
       </div>
     </footer>
