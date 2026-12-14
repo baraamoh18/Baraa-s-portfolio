@@ -49,7 +49,6 @@ export const CardSpotlight = ({
         className="pointer-events-none absolute inset-0 z-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         style={{ background, opacity: isHovering ? 1 : 0 }}
       />
-      <div className="pointer-events-none absolute inset-0 z-0 bg-grid opacity-[0.15]" />
       <div className="relative z-10">{children}</div>
     </div>
   );

@@ -18,15 +18,15 @@ const ProjectMetaRow = ({ project }: ProjectMetaRowProps) => {
   return (
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-        <span className="rounded-full border border-white/10 px-3 py-1">{project.year}</span>
-        <span className="rounded-full border border-white/10 px-3 py-1">{project.role}</span>
+        <span className="rounded-md border border-white/10 px-2.5 py-1">{project.year}</span>
+        <span className="rounded-md border border-white/10 px-2.5 py-1">{project.role}</span>
       </div>
 
       <div className="flex flex-wrap gap-2">
         {project.tech.map((tech) => (
           <span
             key={tech}
-            className="rounded-full bg-white/[0.04] px-3 py-1 text-xs text-muted-foreground"
+            className="rounded-md bg-white/[0.04] px-2.5 py-1 text-xs text-muted-foreground"
           >
             {tech}
           </span>
@@ -82,10 +82,11 @@ export const ProjectsSection = () => {
 
   return (
     <section id="projects" className="relative py-24 sm:py-32">
-      <AmbientBackground showGrid={false} />
+      <AmbientBackground showGrain={false} />
 
       <div className="container relative flex flex-col gap-16">
         <SectionHeading
+          number="02"
           eyebrow={t("projects.eyebrow")}
           title={t("projects.title")}
           description={t("projects.description")}

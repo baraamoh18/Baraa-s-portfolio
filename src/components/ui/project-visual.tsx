@@ -49,7 +49,7 @@ export const ProjectVisual = ({ id, title, className }: ProjectVisualProps) => {
           />
         ) : (
           <>
-            <div className="absolute inset-0 bg-grid opacity-20" />
+            <div className="absolute inset-0 bg-grain opacity-[0.08]" />
 
             <motion.span
               initial={{ opacity: 0, scale: 0.92 }}

@@ -19,6 +19,8 @@ const Stat = ({ value, label }: StatProps) => (
   </div>
 );
 
+const HIGHLIGHT_KEYS = ["react", "rtl", "motion"] as const;
+
 export const HeroSection = () => {
   const { t } = useTranslation();
   const words = t("hero.words", { returnObjects: true }) as unknown as string[];
@@ -71,8 +73,7 @@ export const HeroSection = () => {
               href="/Albaraa_resume.pdf"
               download="Baraa_CV.pdf"
               className={cn(buttonVariants({ size: "lg", variant: "outline" }), "gap-2")}
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.96 }}
+              whileTap={{ scale: 0.98 }}
               transition={{ type: "spring", stiffness: 400, damping: 20 }}
             >
               <Download className="h-4 w-4" />
@@ -80,26 +81,26 @@ export const HeroSection = () => {
             </motion.a>
           </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-            className="mt-4 grid grid-cols-3 gap-8 border-t border-white/10 pt-6"
-          >
-            <Stat value="React & TS" label="Core Architecture" />
-            <Stat value="Tailwind" label="Pixel-Perfect UI" />
-            <Stat value="Framer" label="Fluid Motion Design" />
-          </motion.div>
+          <div className="mt-4 grid grid-cols-3 gap-8 border-t border-white/10 pt-6">
+            {HIGHLIGHT_KEYS.map((key) => (
+              <Stat
+                key={key}
+                value={t(`hero.highlights.${key}.value`)}
+                label={t(`hero.highlights.${key}.label`)}
+              />
+            ))}
+          </div>
         </div>
 
         <motion.div
-          initial={{ opacity: 0, scale: 0.92 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
         >
           <GlowingAvatar
             src="/images/headshot.webp"
             alt={t("hero.greeting")}
+            caption={t("hero.photoCaption")}
             href="https://www.linkedin.com/in/albaraa-mohamed-830498284/"
             className="h-[26rem] sm:h-[32rem]"
           />

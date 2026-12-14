@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { AnimatePresence, motion } from "framer-motion";
 import { CheckCircle2, Clock, Loader2, Mail, MapPin, XCircle } from "lucide-react";
 import { FloatingField } from "@/components/ui/form-field";
-import { MagneticButton } from "@/components/ui/magnetic-button";
+import { Button } from "@/components/ui/button";
 import { AmbientBackground } from "@/components/ui/ambient-background";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { SITE_CONFIG } from "@/data/site";
@@ -71,6 +71,7 @@ export const ContactSection = () => {
       <div className="container relative grid grid-cols-1 gap-16 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
         <div className="flex flex-col gap-10">
           <SectionHeading
+          number="03"
             align="start"
             eyebrow={t("contact.eyebrow")}
             title={t("contact.title")}
@@ -137,7 +138,7 @@ export const ContactSection = () => {
           />
 
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <MagneticButton type="submit" disabled={isSubmitting} className="w-full sm:w-auto">
+            <Button type="submit" size="lg" disabled={isSubmitting} className="w-full sm:w-auto">
               {isSubmitting ? (
                 <>
                   <Loader2 className="h-4 w-4 animate-spin" />
@@ -146,7 +147,7 @@ export const ContactSection = () => {
               ) : (
                 t("contact.form.submit")
               )}
-            </MagneticButton>
+            </Button>
 
             <AnimatePresence mode="wait">
               {status === "success" && (
@@ -173,7 +174,7 @@ interface InfoRowProps {
 const InfoRow = ({ icon: Icon, label, value, href }: InfoRowProps) => {
   const content = (
     <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.02] px-5 py-4 transition-colors hover:border-white/20 hover:bg-white/[0.04]">
-      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.03]">
+      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03]">
         <Icon className="h-4 w-4 text-foreground" />
       </div>
       <div className="flex flex-col">

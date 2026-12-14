@@ -39,6 +39,9 @@
   --surface-foreground: 0 0% 95%;
 
   --radius: 0.9rem;
+
+  /* One warm accent so the monochrome palette has a bit of personality */
+  --sand: 32 78% 64%;
 }
 
 * {
@@ -113,6 +116,12 @@ html[dir="rtl"] body {
       ),
       linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
     background-size: 44px 44px;
+  }
+
+  /* Fine film grain, used behind the hero and contact sections */
+  .bg-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+    background-size: 160px 160px;
   }
 
   .noise-overlay {
